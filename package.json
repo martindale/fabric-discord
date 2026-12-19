@@ -43,7 +43,7 @@
   },
   "homepage": "https://github.com/FabricLabs/fabric-discord#readme",
   "engines": {
-    "node": "26.13.0",
+    "node": "26.15.1",
     "npm": ">=12.0.0"
   },
   "dependencies": {
@@ -60,7 +60,8 @@
     "mocha": "=12.0.3"
   },
   "overrides": {
+    "tar": "=8.1.5",
     "glob@>=9.0.0 <14.0.2": "=14.0.6",
-    "minimatch@>=9.0.0 <11.0.1": "=11.0.9"
+    "minimatch@>=9.0.0 <11.0.1": "=11.0.11"
   }
 }
